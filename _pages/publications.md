@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Authors are listed in alphabetical order unless marked with *.
 nav: true
 nav_order: 2
