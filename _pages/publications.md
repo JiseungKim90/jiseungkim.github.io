@@ -17,14 +17,14 @@ nav_order: 2
 
 <h2>Refereed Conference Papers</h2>
 
-{% bibliography --query @inproceedings %}
+{% bibliography --group_by none --query @inproceedings %}
 
 <h2>Journal Articles</h2>
 
-{% bibliography --query @article %}
+{% bibliography --group_by none --query @article %}
 
 <h2>Preprints</h2>
 
-{% bibliography --query @misc %}
+{% bibliography --group_by none --query @misc %}
 
 </div>
