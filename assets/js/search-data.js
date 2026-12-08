@@ -10,7 +10,7 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-publications",
-          title: "publications",
+          title: "Publications",
           description: "Authors are listed in alphabetical order unless marked with *.",
           section: "Navigation",
           handler: () => {
