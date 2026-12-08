@@ -15,11 +15,11 @@ nav_order: 2
 
 <div class="publications">
 
-<h2>Conference Papers</h2>
+<h2>Refereed Conference Papers</h2>
 
 {% bibliography --query @inproceedings %}
 
-<h2>Journal Papers</h2>
+<h2>Journal Articles</h2>
 
 {% bibliography --query @article %}
 
