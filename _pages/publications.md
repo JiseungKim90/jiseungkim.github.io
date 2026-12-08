@@ -23,4 +23,8 @@ nav_order: 2
 
 {% bibliography --query @article %}
 
+<h2>Preprints</h2>
+
+{% bibliography --query @misc %}
+
 </div>
