@@ -1,30 +1,58 @@
 metadata:
-  last_updated: '2026-12-23'
+  last_updated: '2026-12-25'
 papers:
   _-ziFRMAAAAJ:0EnyYjriUFMC:
     citations: 8
     title: (In) Security of Threshold Fully Homomorphic Encryption based on Shamir Secret Sharing
     year: '2024'
-  _-ziFRMAAAAJ:5nxA0vEk-isC:
-    citations: 6
-    title: Revisiting Shuffle-Based Private Set Unions with Reduced Communication.
-    year: '2024'
+  _-ziFRMAAAAJ:4DMP91E08xMC:
+    citations: 0
+    title: Key Recovery of the Edge-Based Quantum-Secure Fully Homomorphic Encryption Scheme
+    year: '2026'
+  _-ziFRMAAAAJ:4TOpqqG69KYC:
+    citations: 1
+    title: Reaction Attack on CKKS Deployments with Asymptotically Optimal Query Complexity
+    year: '2026'
+  _-ziFRMAAAAJ:7PzlFSSx8tAC:
+    citations: 0
+    title: "Comment on \u201CRCME: A Reputation Incentive Committee Consensus-Based for Matchmaking Encryption in IoT Healthcare\u201D"
+    year: '2025'
   _-ziFRMAAAAJ:8k81kl-MbHgC:
     citations: 0
     title: Security Analysis on TiGER KEM in KpqC Round 1 Competition Using Meet-LWE Attack
     year: '2023'
+  _-ziFRMAAAAJ:9ZlFYXVOiuMC:
+    citations: 0
+    title: Exact -CVP via Euclidean SVP in Polynomial Space
+    year: '2026'
   _-ziFRMAAAAJ:9yKSN-GCB0IC:
     citations: 23
     title: 'A polynomial time algorithm for breaking NTRU encryption with multiple keys: J. Kim, C. Lee'
     year: '2023'
-  _-ziFRMAAAAJ:LkGwnXOMwfcC:
-    citations: 5
-    title: 'Reduce and Prange: Revisiting Prange''s Information Set Decoding for LPN and RSD.'
-    year: '2024'
+  _-ziFRMAAAAJ:IWHjjKOFINEC:
+    citations: 0
+    title: CCA2 Attacks on the Revocable Policy Hiding Bilateral Access Control Scheme With Equality Test for IIoT Environment
+    year: '2026'
+  _-ziFRMAAAAJ:KlAtU1dfN6UC:
+    citations: 0
+    title: "Comments on \u201CAttribute-Based Hierarchical Access Control With Extendable Policy\u201D"
+    year: '2026'
+  _-ziFRMAAAAJ:L8Ckcad2t8MC:
+    citations: 0
+    title: Insecurity of Forward Secure Equality Test for Secure Data Sharing in Healthcare Systems
+    year: '2026'
+  _-ziFRMAAAAJ:M3ejUd6NZC8C:
+    citations: 0
+    title: Enhanced private set union from secret-shared private membership test
+    year: '2026'
   _-ziFRMAAAAJ:MXK_kJrjxJIC:
     citations: 1
     title: Fully Encrypted Machine Learning Protocol using Functional Encryption.
     year: '2024'
+  _-ziFRMAAAAJ:QIV2ME_5wuYC:
+    citations: 7
+    title: One Discrete Gaussian Sample in  Time
+    year: '2026'
   _-ziFRMAAAAJ:Se3iqnhoufwC:
     citations: 18
     title: 'Statistical zeroizing attack: Cryptanalysis of candidates of BP obfuscation over GGH15 multilinear map'
@@ -33,6 +61,10 @@ papers:
     citations: 1
     title: "(In) security of concrete instantiation of Lin17\u2019s functional encryption scheme from noisy multilinear maps"
     year: '2021'
+  _-ziFRMAAAAJ:ULOm3_A8WrAC:
+    citations: 1
+    title: Superlattice methods for the shortest vector problem and discrete Gaussian sampling
+    year: '2026'
   _-ziFRMAAAAJ:UeHWp8X0CEIC:
     citations: 0
     title: Finding small roots for bivariate polynomials over the ring of integers
@@ -45,18 +77,54 @@ papers:
     citations: 16
     title: Cryptanalyses of branching program obfuscations over GGH13 multilinear map from the NTRU problem
     year: '2018'
+  _-ziFRMAAAAJ:Wp0gIr-vW9MC:
+    citations: 0
+    title: Adaptive-Input-Secure Updatable Private Set Union
+    year: '2026'
+  _-ziFRMAAAAJ:YOwf2qJgpHMC:
+    citations: 0
+    title: "A Private\u2010Identifier System From Scalable Private Set Union"
+    year: '2026'
   _-ziFRMAAAAJ:YsMSGLbcyi4C:
     citations: 0
     title: Mathematical Analysis of the Indistinguishability Obfuscations
     year: '2020'
+  _-ziFRMAAAAJ:ZeXyd9-uunAC:
+    citations: 0
+    title: Regular Syndrome Decoding Is Easier Than Previously Estimated
+    year: '2026'
+  _-ziFRMAAAAJ:Zph67rFs4hoC:
+    citations: 13
+    title: Private Set Operations from Circuit-Based PSI
+    year: '2026'
   _-ziFRMAAAAJ:_FxGoFyzp5QC:
     citations: 36
     title: 'Adventures in crypto dark matter: Attacks and fixes for weak pseudorandom functions'
     year: '2021'
+  _-ziFRMAAAAJ:_kc_bZDykSQC:
+    citations: 7
+    title: "Reduce and Prange: Revisiting Prange\u2019s ISD for Solving SD/RSD over Large Fields"
+    year: '2026'
+  _-ziFRMAAAAJ:aqlVkmm33-oC:
+    citations: 0
+    title: Fast Provable Algorithms for Approximate CVP and Exact SVP on Random -ary Lattices
+    year: '2026'
+  _-ziFRMAAAAJ:dhFuZR0502QC:
+    citations: 1
+    title: 'From Perfect to Approximate Hints: Efficient LWE Secret Recovery Leveraging Low Hamming Weight'
+    year: '2026'
   _-ziFRMAAAAJ:eQOLeE2rZwMC:
     citations: 8
     title: Algorithms for CRT-variant of approximate greatest common divisor problem
     year: '2020'
+  _-ziFRMAAAAJ:hC7cP41nSMkC:
+    citations: 1
+    title: Revisiting Shamir Secret Sharing for Threshold Fully Homomorphic Encryption
+    year: '2026'
+  _-ziFRMAAAAJ:hFOr9nPyWt4C:
+    citations: 0
+    title: Asymptotic Analysis of Ternary Sparse LWE
+    year: '2026'
   _-ziFRMAAAAJ:hqOjcs7Dif8C:
     citations: 38
     title: Improved universal thresholdizer from iterative shamir secret sharing
@@ -65,14 +133,26 @@ papers:
     citations: 0
     title: Worst-case Analysis of Lattice Enumeration Algorithm over Modules
     year: '2025'
+  _-ziFRMAAAAJ:mB3voiENLucC:
+    citations: 0
+    title: Faster Provable Algorithm For Random Modular Subset Sum
+    year: '2026'
+  _-ziFRMAAAAJ:mVmsd5A6BfQC:
+    citations: 0
+    title: 'Shuffling is Not Enough: Breaking Permutation-Based Model Confidentiality in Hybrid FHE Inference'
+    year: '2026'
+  _-ziFRMAAAAJ:qUcmZB5y_30C:
+    citations: 16
+    title: "A hybrid of lattice-reduction and Meet-LWE via near-collision on babai\u2019s plane"
+    year: '2026'
   _-ziFRMAAAAJ:qjMakFHDy7sC:
     citations: 6
     title: Amortized efficient zk-SNARK from linear-only RLWE encodings
     year: '2023'
-  _-ziFRMAAAAJ:roLk4NBRz8UC:
-    citations: 8
-    title: "Let\u2019s meet ternary keys on babai\u2019s plane: A hybrid of lattice-reduction and meet-lwe"
-    year: '2022'
+  _-ziFRMAAAAJ:qxL8FJ1GzNcC:
+    citations: 1
+    title: "Cryptanalysis and Modification of Yang et al.\u2019s Certificateless Multi-User Matchmaking Encryption Scheme"
+    year: '2025'
   _-ziFRMAAAAJ:ufrVoPGSRksC:
     citations: 8
     title: Cryptanalysis on the HHSS obfuscation arising from absence of safeguards
